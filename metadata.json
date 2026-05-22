@@ -1,0 +1,6 @@
+{
+  "name": "لعبة تريفيا الجماعية",
+  "description": "تطبيق لعبة تريفيا جماعية متعددة المستويات مصممة كواجهة تطبيق للهواتف الذكية (APK) مع ميزة إضافة الأسئلة بالجملة والتحكم باللاعبين والأسئلة كاملة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
